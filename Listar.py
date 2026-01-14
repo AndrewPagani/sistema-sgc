@@ -7,10 +7,10 @@ def ListMembros():
     dados = cursor.fetchall()
 
     for linha in dados:
+        print('')
         print(linha)
 
     conn.close()
-
 def ListUnidades():
     conn = sqlite3.connect('dados/unidades.db')
     cursor = conn.cursor()
@@ -19,10 +19,10 @@ def ListUnidades():
     dados = cursor.fetchall()
 
     for linha in dados:
+     print('   ')
      print(linha)
 
     conn.close()
-
 def ListClass():
     conn = sqlite3.connect('dados/classes.db')
     cursor = conn.cursor()
@@ -31,10 +31,10 @@ def ListClass():
     dados = cursor.fetchall()
 
     for linha in dados:
+        print('')
         print(linha)
 
     conn.close()
-
 def ListEspec():
     conn = sqlite3.connect('dados/especialidades.db')
     cursor = conn.cursor()
@@ -43,6 +43,7 @@ def ListEspec():
     dados = cursor.fetchall()
 
     for linha in dados:
+     print('   ')
      print(linha)
 
     conn.close()
