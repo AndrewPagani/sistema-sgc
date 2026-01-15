@@ -1,13 +1,11 @@
-import time
-from Listar import ListMembros, ListUnidades, ListClass, ListEspec
-from Cadastros import CadastroMembros, CadastroUnidades, CadastroClass, CadastroEsp
+from imports import *
+
+Ver_tables()
 
 print('Bem-Vindo ao Sistema de Gerenciamento de Clubes')
 while True:
     print('O que você deseja fazer?')
     time.sleep(1)
-
-    # Teste
 
     print('1 - Cadastrar Unidade')
     print('2 - Listar Unidades')
